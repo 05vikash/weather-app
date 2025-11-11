@@ -51,5 +51,5 @@ This project helped me understand how the frontend and backend communicate while
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/weather-widget.git
-   cd weather-widget
+   git clone https://github.com/05vikash/weather-app.git
+   cd weather-app
